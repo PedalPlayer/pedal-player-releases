@@ -33,7 +33,7 @@ The installer is digitally signed. A brand-new app can still show "Windows prote
 
 ## License and free version
 
-The 14-day trial unlocks everything. After that, a free version keeps working for files Windows plays directly (MP3, WAV, M4A, MP4), with your pedal, speed, markers and Clean up audio. Opening FTR, Liberty, DSS and other formats that need converting is part of the $19 license. [Manage your license and PCs](https://polar.sh/pedal-player/portal).
+The 14-day trial unlocks everything. After that, a free version keeps working for audio files (MP3, WAV, M4A, FLAC and similar), with your pedal, speed and markers. Video files (MP4, MOV and others), Clean up audio, court and dictation formats (FTR, Liberty, DSS and others that need converting), the waveform, hotkeys in Word and timestamp typing need a [$19 license](https://buy.polar.sh/polar_cl_OUSOEKJlLq8l57ef2C9DZ1Qmm8t73j3Als0MH1y5L64). [Manage your license and PCs](https://polar.sh/pedal-player/portal).
 
 ## Support
 
