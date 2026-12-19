@@ -29,7 +29,7 @@
 
 Windows 10 or 11 (64-bit). About a 180 MB download. A USB foot pedal is optional: keyboard hotkeys work too.
 
-The installer is digitally signed by **Isaiah Michael Muzquiz Wood**. A brand-new app can still show "Windows protected your PC" at first: click **More info → Run anyway**.
+The installer is digitally signed. A brand-new app can still show "Windows protected your PC" at first: click **More info → Run anyway**.
 
 ## License and free version
 
